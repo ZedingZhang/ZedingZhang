@@ -17,7 +17,7 @@
   </a>
 </h1>
 
-Focusing on agent development, agent safety, edge inference, backend systems and embodied AI
+Focusing on agent development, edge inference, backend systems and embodied AI
 
 ## Contribution Activity
 
