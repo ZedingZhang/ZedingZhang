@@ -3,15 +3,15 @@
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=7BA0C4&width=650&height=40&lines=Hi!+I'm+Zeding+Zhang."
+        srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=7BA0C4&width=650&height=40&lines=Hi!+Welcome+to+Zeding%27s+Github!"
       />
       <source
         media="(prefers-color-scheme: light)"
-        srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=466785&width=650&height=40&lines=Hi!+I'm+Zeding+Zhang."
+        srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=466785&width=650&height=40&lines=Hi!+Welcome+to+Zeding%27s+Github!"
       />
       <img
-        alt="Hi! Welcome to my Github!"
-        src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=466785&width=650&height=40&lines=Hi!+I'm+Zeding+Zhang."
+        alt="Hi! Welcome to Zeding's Github!"
+        src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=466785&width=650&height=40&lines=Hi!+Welcome+to+Zeding%27s+Github!"
       />
     </picture>
   </a>
