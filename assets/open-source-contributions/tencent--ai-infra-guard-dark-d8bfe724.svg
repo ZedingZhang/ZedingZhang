@@ -76,7 +76,7 @@
     <path d="M 8.5 1.5 L 1.5 8.5"/>
   </g>
   <g transform="translate(577, 10)">
-    <path class="bar" d="M 0 0 H 8.58 Q 12.58 0 12.58 4.00 V 14.00 Q 12.58 18 8.58 18 H 0 Z" fill="url(#starBarGrad-dark)" style="animation-delay: 2387ms;"/>
+    <path class="bar" d="M 0 0 H 8.59 Q 12.59 0 12.59 4.00 V 14.00 Q 12.59 18 8.59 18 H 0 Z" fill="url(#starBarGrad-dark)" style="animation-delay: 2387ms;"/>
   </g>
   <g transform="translate(597.6, 23)">
     <text class="bar-value-right" x="0" y="0" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" style="animation-delay: 3667ms;"><tspan fill="#8B949E">8.0k</tspan><tspan font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#7BA5A0" dx="1.5">&#9733;</tspan></text>
