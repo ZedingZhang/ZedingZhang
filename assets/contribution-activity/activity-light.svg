@@ -1,36 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" fill="none" role="img" aria-label="1210 contributions over the last 31 days across Commits, PRs, Issues, Reviews, and Other">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" fill="none" role="img" aria-label="1144 contributions over the last 31 days across Commits, PRs, Issues, Reviews, and Other">
   <defs>
-    <clipPath id="bar-clip-light-0"><path d="M 49.23 228 V 124.20 Q 49.23 120.70 52.73 120.70 H 61.73 Q 65.23 120.70 65.23 124.20 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-1"><path d="M 75.68 228 V 179.30 Q 75.68 175.80 79.18 175.80 H 88.18 Q 91.68 175.80 91.68 179.30 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-2"><path d="M 102.13 228 V 157.55 Q 102.13 154.05 105.63 154.05 H 114.63 Q 118.13 154.05 118.13 157.55 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-3"><path d="M 128.58 228 V 147.40 Q 128.58 143.90 132.08 143.90 H 141.08 Q 144.58 143.90 144.58 147.40 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-4"><path d="M 155.03 228 V 161.90 Q 155.03 158.40 158.53 158.40 H 167.53 Q 171.03 158.40 171.03 161.90 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-5"><path d="M 181.48 228 V 190.90 Q 181.48 187.40 184.98 187.40 H 193.98 Q 197.48 187.40 197.48 190.90 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-6"><path d="M 207.94 228 V 206.85 Q 207.94 203.35 211.44 203.35 H 220.44 Q 223.94 203.35 223.94 206.85 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-7"><path d="M 234.39 228 V 224.25 Q 234.39 220.75 237.89 220.75 H 246.89 Q 250.39 220.75 250.39 224.25 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-0"><path d="M 49.23 228 V 179.30 Q 49.23 175.80 52.73 175.80 H 61.73 Q 65.23 175.80 65.23 179.30 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-1"><path d="M 75.68 228 V 157.55 Q 75.68 154.05 79.18 154.05 H 88.18 Q 91.68 154.05 91.68 157.55 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-2"><path d="M 102.13 228 V 147.40 Q 102.13 143.90 105.63 143.90 H 114.63 Q 118.13 143.90 118.13 147.40 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-3"><path d="M 128.58 228 V 161.90 Q 128.58 158.40 132.08 158.40 H 141.08 Q 144.58 158.40 144.58 161.90 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-4"><path d="M 155.03 228 V 190.90 Q 155.03 187.40 158.53 187.40 H 167.53 Q 171.03 187.40 171.03 190.90 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-5"><path d="M 181.48 228 V 206.85 Q 181.48 203.35 184.98 203.35 H 193.98 Q 197.48 203.35 197.48 206.85 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-6"><path d="M 207.94 228 V 224.25 Q 207.94 220.75 211.44 220.75 H 220.44 Q 223.94 220.75 223.94 224.25 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-7"><path d="M 234.39 228 V 190.90 Q 234.39 187.40 237.89 187.40 H 246.89 Q 250.39 187.40 250.39 190.90 V 228 Z"/></clipPath>
     <clipPath id="bar-clip-light-8"><path d="M 260.84 228 V 190.90 Q 260.84 187.40 264.34 187.40 H 273.34 Q 276.84 187.40 276.84 190.90 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-9"><path d="M 287.29 228 V 190.90 Q 287.29 187.40 290.79 187.40 H 299.79 Q 303.29 187.40 303.29 190.90 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-10"><path d="M 313.74 228 V 208.30 Q 313.74 204.80 317.24 204.80 H 326.24 Q 329.74 204.80 329.74 208.30 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-11"><path d="M 340.19 228 V 119.85 Q 340.19 116.35 343.69 116.35 H 352.69 Q 356.19 116.35 356.19 119.85 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-12"><path d="M 366.65 228 V 209.75 Q 366.65 206.25 370.15 206.25 H 379.15 Q 382.65 206.25 382.65 209.75 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-13"><path d="M 393.10 228 V 96.65 Q 393.10 93.15 396.60 93.15 H 405.60 Q 409.10 93.15 409.10 96.65 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-14"><path d="M 419.55 228 V 188.00 Q 419.55 184.50 423.05 184.50 H 432.05 Q 435.55 184.50 435.55 188.00 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-15"><path d="M 446.00 228 V 209.75 Q 446.00 206.25 449.50 206.25 H 458.50 Q 462.00 206.25 462.00 209.75 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-16"><path d="M 472.45 228 V 214.10 Q 472.45 210.60 475.95 210.60 H 484.95 Q 488.45 210.60 488.45 214.10 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-17"><path d="M 498.90 228 V 176.40 Q 498.90 172.90 502.40 172.90 H 511.40 Q 514.90 172.90 514.90 176.40 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-18"><path d="M 525.35 228 V 188.00 Q 525.35 184.50 528.85 184.50 H 537.85 Q 541.35 184.50 541.35 188.00 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-19"><path d="M 551.81 228 V 159.00 Q 551.81 155.50 555.31 155.50 H 564.31 Q 567.81 155.50 567.81 159.00 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-20"><path d="M 578.26 228 V 217.00 Q 578.26 213.50 581.76 213.50 H 590.76 Q 594.26 213.50 594.26 217.00 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-21"><path d="M 604.71 228 V 183.65 Q 604.71 180.15 608.21 180.15 H 617.21 Q 620.71 180.15 620.71 183.65 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-22"><path d="M 631.16 228 V 124.20 Q 631.16 120.70 634.66 120.70 H 643.66 Q 647.16 120.70 647.16 124.20 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-23"><path d="M 657.61 228 V 153.20 Q 657.61 149.70 661.11 149.70 H 670.11 Q 673.61 149.70 673.61 153.20 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-24"><path d="M 684.06 228 V 182.20 Q 684.06 178.70 687.56 178.70 H 696.56 Q 700.06 178.70 700.06 182.20 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-25"><path d="M 710.52 228 V 150.30 Q 710.52 146.80 714.02 146.80 H 723.02 Q 726.52 146.80 726.52 150.30 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-26"><path d="M 736.97 228 V 226.50 Q 736.97 225.00 738.47 225.00 H 751.47 Q 752.97 225.00 752.97 226.50 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-27"><path d="M 763.42 228 V 74.90 Q 763.42 71.40 766.92 71.40 H 775.92 Q 779.42 71.40 779.42 74.90 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-28"><path d="M 789.87 228 V 211.20 Q 789.87 207.70 793.37 207.70 H 802.37 Q 805.87 207.70 805.87 211.20 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-29"><path d="M 816.32 228 V 176.40 Q 816.32 172.90 819.82 172.90 H 828.82 Q 832.32 172.90 832.32 176.40 V 228 Z"/></clipPath>
-    <clipPath id="bar-clip-light-30"><path d="M 842.77 228 V 176.40 Q 842.77 172.90 846.27 172.90 H 855.27 Q 858.77 172.90 858.77 176.40 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-9"><path d="M 287.29 228 V 208.30 Q 287.29 204.80 290.79 204.80 H 299.79 Q 303.29 204.80 303.29 208.30 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-10"><path d="M 313.74 228 V 119.85 Q 313.74 116.35 317.24 116.35 H 326.24 Q 329.74 116.35 329.74 119.85 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-11"><path d="M 340.19 228 V 209.75 Q 340.19 206.25 343.69 206.25 H 352.69 Q 356.19 206.25 356.19 209.75 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-12"><path d="M 366.65 228 V 96.65 Q 366.65 93.15 370.15 93.15 H 379.15 Q 382.65 93.15 382.65 96.65 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-13"><path d="M 393.10 228 V 188.00 Q 393.10 184.50 396.60 184.50 H 405.60 Q 409.10 184.50 409.10 188.00 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-14"><path d="M 419.55 228 V 209.75 Q 419.55 206.25 423.05 206.25 H 432.05 Q 435.55 206.25 435.55 209.75 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-15"><path d="M 446.00 228 V 214.10 Q 446.00 210.60 449.50 210.60 H 458.50 Q 462.00 210.60 462.00 214.10 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-16"><path d="M 472.45 228 V 176.40 Q 472.45 172.90 475.95 172.90 H 484.95 Q 488.45 172.90 488.45 176.40 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-17"><path d="M 498.90 228 V 188.00 Q 498.90 184.50 502.40 184.50 H 511.40 Q 514.90 184.50 514.90 188.00 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-18"><path d="M 525.35 228 V 159.00 Q 525.35 155.50 528.85 155.50 H 537.85 Q 541.35 155.50 541.35 159.00 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-19"><path d="M 551.81 228 V 217.00 Q 551.81 213.50 555.31 213.50 H 564.31 Q 567.81 213.50 567.81 217.00 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-20"><path d="M 578.26 228 V 183.65 Q 578.26 180.15 581.76 180.15 H 590.76 Q 594.26 180.15 594.26 183.65 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-21"><path d="M 604.71 228 V 124.20 Q 604.71 120.70 608.21 120.70 H 617.21 Q 620.71 120.70 620.71 124.20 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-22"><path d="M 631.16 228 V 153.20 Q 631.16 149.70 634.66 149.70 H 643.66 Q 647.16 149.70 647.16 153.20 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-23"><path d="M 657.61 228 V 182.20 Q 657.61 178.70 661.11 178.70 H 670.11 Q 673.61 178.70 673.61 182.20 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-24"><path d="M 684.06 228 V 150.30 Q 684.06 146.80 687.56 146.80 H 696.56 Q 700.06 146.80 700.06 150.30 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-25"><path d="M 710.52 228 V 226.50 Q 710.52 225.00 712.02 225.00 H 725.02 Q 726.52 225.00 726.52 226.50 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-26"><path d="M 736.97 228 V 74.90 Q 736.97 71.40 740.47 71.40 H 749.47 Q 752.97 71.40 752.97 74.90 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-27"><path d="M 763.42 228 V 211.20 Q 763.42 207.70 766.92 207.70 H 775.92 Q 779.42 207.70 779.42 211.20 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-28"><path d="M 789.87 228 V 176.40 Q 789.87 172.90 793.37 172.90 H 802.37 Q 805.87 172.90 805.87 176.40 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-29"><path d="M 816.32 228 V 172.05 Q 816.32 168.55 819.82 168.55 H 828.82 Q 832.32 168.55 832.32 172.05 V 228 Z"/></clipPath>
+    <clipPath id="bar-clip-light-30"><path d="M 842.77 228 V 224.25 Q 842.77 220.75 846.27 220.75 H 855.27 Q 858.77 220.75 858.77 224.25 V 228 Z"/></clipPath>
   </defs>
   <style>
     @keyframes barRise {
@@ -61,22 +61,22 @@
       animation: totalFadeUp 700ms ease-out both;
     }
   </style>
-  <text x="44" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#57606A">1210 contributions · last 31 days</text>
+  <text x="44" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#57606A">1144 contributions · last 31 days</text>
   <rect x="388.8" y="15.5" width="9" height="9" rx="2" fill="#446688"/>
   <text x="403.8" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#24292F">Commits</text>
-  <text x="457.8" y="23.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">457</text>
+  <text x="457.8" y="23.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">447</text>
   <rect x="498.2" y="15.5" width="9" height="9" rx="2" fill="#6D9C94"/>
   <text x="513.2" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#24292F">PRs</text>
-  <text x="539.2" y="23.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">314</text>
+  <text x="539.2" y="23.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">303</text>
   <rect x="579.6" y="15.5" width="9" height="9" rx="2" fill="#B78478"/>
   <text x="594.6" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#24292F">Issues</text>
-  <text x="641.6" y="23.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">190</text>
+  <text x="641.6" y="23.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">183</text>
   <rect x="682.0" y="15.5" width="9" height="9" rx="2" fill="#8C7FA4"/>
   <text x="697.0" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#24292F">Reviews</text>
   <text x="751.0" y="23.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">14</text>
   <rect x="784.6" y="15.5" width="9" height="9" rx="2" fill="#CFD6DE"/>
   <text x="799.6" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#24292F">Other</text>
-  <text x="839.6" y="23.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">235</text>
+  <text x="839.6" y="23.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">197</text>
   <line x1="44" y1="228" x2="864" y2="228" stroke="#D0D7DE" stroke-width="1"/>
   <text x="36" y="231.50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">0</text>
   <line x1="44" y1="199.00" x2="864" y2="199.00" stroke="#D0D7DE" stroke-width="1" stroke-dasharray="3.5 3.5" stroke-opacity="0.6"/>
@@ -93,308 +93,305 @@
   <text x="36" y="57.50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#57606A">120</text>
   <g class="bar-col" style="animation-delay: 0ms;">
     <g clip-path="url(#bar-clip-light-0)">
-      <rect x="49.23" y="207.40" width="16" height="20.60" fill="#446688"/>
-      <rect x="49.23" y="191.45" width="16" height="16.25" fill="#6D9C94"/>
-      <rect x="49.23" y="181.30" width="16" height="10.45" fill="#B78478"/>
-      <rect x="49.23" y="120.70" width="16" height="60.90" fill="#CFD6DE"/>
+      <rect x="49.23" y="217.55" width="16" height="10.45" fill="#446688"/>
+      <rect x="49.23" y="204.50" width="16" height="13.35" fill="#6D9C94"/>
+      <rect x="49.23" y="194.35" width="16" height="10.45" fill="#B78478"/>
+      <rect x="49.23" y="175.80" width="16" height="18.85" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="57.2" y="115.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 950ms;">74</text>
+  <text class="bar-total" x="57.2" y="170.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 950ms;">36</text>
   <g class="bar-col" style="animation-delay: 35ms;">
     <g clip-path="url(#bar-clip-light-1)">
-      <rect x="75.68" y="217.55" width="16" height="10.45" fill="#446688"/>
-      <rect x="75.68" y="204.50" width="16" height="13.35" fill="#6D9C94"/>
-      <rect x="75.68" y="194.35" width="16" height="10.45" fill="#B78478"/>
-      <rect x="75.68" y="175.80" width="16" height="18.85" fill="#CFD6DE"/>
+      <rect x="75.68" y="204.50" width="16" height="23.50" fill="#446688"/>
+      <rect x="75.68" y="182.75" width="16" height="22.05" fill="#6D9C94"/>
+      <rect x="75.68" y="165.35" width="16" height="17.70" fill="#B78478"/>
+      <rect x="75.68" y="163.90" width="16" height="1.75" fill="#8C7FA4"/>
+      <rect x="75.68" y="154.05" width="16" height="10.15" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="83.7" y="170.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 985ms;">36</text>
+  <text class="bar-total" x="83.7" y="149.1" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 985ms;">51</text>
   <g class="bar-col" style="animation-delay: 70ms;">
     <g clip-path="url(#bar-clip-light-2)">
-      <rect x="102.13" y="204.50" width="16" height="23.50" fill="#446688"/>
-      <rect x="102.13" y="182.75" width="16" height="22.05" fill="#6D9C94"/>
-      <rect x="102.13" y="165.35" width="16" height="17.70" fill="#B78478"/>
-      <rect x="102.13" y="163.90" width="16" height="1.75" fill="#8C7FA4"/>
-      <rect x="102.13" y="154.05" width="16" height="10.15" fill="#CFD6DE"/>
+      <rect x="102.13" y="211.75" width="16" height="16.25" fill="#446688"/>
+      <rect x="102.13" y="175.50" width="16" height="36.55" fill="#6D9C94"/>
+      <rect x="102.13" y="155.20" width="16" height="20.60" fill="#B78478"/>
+      <rect x="102.13" y="143.90" width="16" height="11.60" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="110.1" y="149.1" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1020ms;">51</text>
+  <text class="bar-total" x="110.1" y="138.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1020ms;">58</text>
   <g class="bar-col" style="animation-delay: 105ms;">
     <g clip-path="url(#bar-clip-light-3)">
-      <rect x="128.58" y="211.75" width="16" height="16.25" fill="#446688"/>
-      <rect x="128.58" y="175.50" width="16" height="36.55" fill="#6D9C94"/>
-      <rect x="128.58" y="155.20" width="16" height="20.60" fill="#B78478"/>
-      <rect x="128.58" y="143.90" width="16" height="11.60" fill="#CFD6DE"/>
+      <rect x="128.58" y="192.90" width="16" height="35.10" fill="#446688"/>
+      <rect x="128.58" y="175.50" width="16" height="17.70" fill="#6D9C94"/>
+      <rect x="128.58" y="162.45" width="16" height="13.35" fill="#B78478"/>
+      <rect x="128.58" y="158.40" width="16" height="4.35" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="136.6" y="138.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1055ms;">58</text>
+  <text class="bar-total" x="136.6" y="153.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1055ms;">48</text>
   <g class="bar-col" style="animation-delay: 140ms;">
     <g clip-path="url(#bar-clip-light-4)">
-      <rect x="155.03" y="192.90" width="16" height="35.10" fill="#446688"/>
-      <rect x="155.03" y="175.50" width="16" height="17.70" fill="#6D9C94"/>
-      <rect x="155.03" y="162.45" width="16" height="13.35" fill="#B78478"/>
-      <rect x="155.03" y="158.40" width="16" height="4.35" fill="#CFD6DE"/>
+      <rect x="155.03" y="214.65" width="16" height="13.35" fill="#446688"/>
+      <rect x="155.03" y="205.95" width="16" height="9.00" fill="#6D9C94"/>
+      <rect x="155.03" y="198.70" width="16" height="7.55" fill="#B78478"/>
+      <rect x="155.03" y="187.40" width="16" height="11.60" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="163.0" y="153.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1090ms;">48</text>
+  <text class="bar-total" x="163.0" y="182.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1090ms;">28</text>
   <g class="bar-col" style="animation-delay: 175ms;">
     <g clip-path="url(#bar-clip-light-5)">
-      <rect x="181.48" y="214.65" width="16" height="13.35" fill="#446688"/>
-      <rect x="181.48" y="205.95" width="16" height="9.00" fill="#6D9C94"/>
-      <rect x="181.48" y="198.70" width="16" height="7.55" fill="#B78478"/>
-      <rect x="181.48" y="187.40" width="16" height="11.60" fill="#CFD6DE"/>
+      <rect x="181.48" y="223.35" width="16" height="4.65" fill="#446688"/>
+      <rect x="181.48" y="216.10" width="16" height="7.55" fill="#6D9C94"/>
+      <rect x="181.48" y="208.85" width="16" height="7.55" fill="#B78478"/>
+      <rect x="181.48" y="203.35" width="16" height="5.80" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="189.5" y="182.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1125ms;">28</text>
+  <text class="bar-total" x="189.5" y="198.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1125ms;">17</text>
   <g class="bar-col" style="animation-delay: 210ms;">
     <g clip-path="url(#bar-clip-light-6)">
-      <rect x="207.94" y="223.35" width="16" height="4.65" fill="#446688"/>
-      <rect x="207.94" y="216.10" width="16" height="7.55" fill="#6D9C94"/>
-      <rect x="207.94" y="208.85" width="16" height="7.55" fill="#B78478"/>
-      <rect x="207.94" y="203.35" width="16" height="5.80" fill="#CFD6DE"/>
+      <rect x="207.94" y="226.25" width="16" height="1.75" fill="#446688"/>
+      <rect x="207.94" y="223.35" width="16" height="3.20" fill="#6D9C94"/>
+      <rect x="207.94" y="220.75" width="16" height="2.90" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="215.9" y="198.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1160ms;">17</text>
+  <text class="bar-total" x="215.9" y="215.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1160ms;">5</text>
   <g class="bar-col" style="animation-delay: 245ms;">
     <g clip-path="url(#bar-clip-light-7)">
-      <rect x="234.39" y="226.25" width="16" height="1.75" fill="#446688"/>
-      <rect x="234.39" y="223.35" width="16" height="3.20" fill="#6D9C94"/>
-      <rect x="234.39" y="220.75" width="16" height="2.90" fill="#CFD6DE"/>
+      <rect x="234.39" y="223.35" width="16" height="4.65" fill="#446688"/>
+      <rect x="234.39" y="216.10" width="16" height="7.55" fill="#6D9C94"/>
+      <rect x="234.39" y="213.20" width="16" height="3.20" fill="#B78478"/>
+      <rect x="234.39" y="187.40" width="16" height="26.10" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="242.4" y="215.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1195ms;">5</text>
+  <text class="bar-total" x="242.4" y="182.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1195ms;">28</text>
   <g class="bar-col" style="animation-delay: 280ms;">
     <g clip-path="url(#bar-clip-light-8)">
-      <rect x="260.84" y="223.35" width="16" height="4.65" fill="#446688"/>
-      <rect x="260.84" y="216.10" width="16" height="7.55" fill="#6D9C94"/>
-      <rect x="260.84" y="213.20" width="16" height="3.20" fill="#B78478"/>
-      <rect x="260.84" y="187.40" width="16" height="26.10" fill="#CFD6DE"/>
+      <rect x="260.84" y="220.45" width="16" height="7.55" fill="#446688"/>
+      <rect x="260.84" y="214.65" width="16" height="6.10" fill="#6D9C94"/>
+      <rect x="260.84" y="210.30" width="16" height="4.65" fill="#B78478"/>
+      <rect x="260.84" y="187.40" width="16" height="23.20" fill="#CFD6DE"/>
     </g>
   </g>
   <text class="bar-total" x="268.8" y="182.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1230ms;">28</text>
   <g class="bar-col" style="animation-delay: 315ms;">
     <g clip-path="url(#bar-clip-light-9)">
-      <rect x="287.29" y="220.45" width="16" height="7.55" fill="#446688"/>
-      <rect x="287.29" y="214.65" width="16" height="6.10" fill="#6D9C94"/>
-      <rect x="287.29" y="210.30" width="16" height="4.65" fill="#B78478"/>
-      <rect x="287.29" y="187.40" width="16" height="23.20" fill="#CFD6DE"/>
+      <rect x="287.29" y="217.55" width="16" height="10.45" fill="#446688"/>
+      <rect x="287.29" y="211.75" width="16" height="6.10" fill="#6D9C94"/>
+      <rect x="287.29" y="208.85" width="16" height="3.20" fill="#B78478"/>
+      <rect x="287.29" y="204.80" width="16" height="4.35" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="295.3" y="182.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1265ms;">28</text>
+  <text class="bar-total" x="295.3" y="199.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1265ms;">16</text>
   <g class="bar-col" style="animation-delay: 350ms;">
     <g clip-path="url(#bar-clip-light-10)">
-      <rect x="313.74" y="217.55" width="16" height="10.45" fill="#446688"/>
-      <rect x="313.74" y="211.75" width="16" height="6.10" fill="#6D9C94"/>
-      <rect x="313.74" y="208.85" width="16" height="3.20" fill="#B78478"/>
-      <rect x="313.74" y="204.80" width="16" height="4.35" fill="#CFD6DE"/>
+      <rect x="313.74" y="197.25" width="16" height="30.75" fill="#446688"/>
+      <rect x="313.74" y="134.90" width="16" height="62.65" fill="#6D9C94"/>
+      <rect x="313.74" y="118.95" width="16" height="16.25" fill="#B78478"/>
+      <rect x="313.74" y="116.35" width="16" height="2.90" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="321.7" y="199.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1300ms;">16</text>
+  <text class="bar-total" x="321.7" y="111.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1300ms;">77</text>
   <g class="bar-col" style="animation-delay: 385ms;">
     <g clip-path="url(#bar-clip-light-11)">
-      <rect x="340.19" y="197.25" width="16" height="30.75" fill="#446688"/>
-      <rect x="340.19" y="134.90" width="16" height="62.65" fill="#6D9C94"/>
-      <rect x="340.19" y="118.95" width="16" height="16.25" fill="#B78478"/>
-      <rect x="340.19" y="116.35" width="16" height="2.90" fill="#CFD6DE"/>
+      <rect x="340.19" y="224.80" width="16" height="3.20" fill="#446688"/>
+      <rect x="340.19" y="220.45" width="16" height="4.65" fill="#6D9C94"/>
+      <rect x="340.19" y="206.25" width="16" height="14.50" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="348.2" y="111.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1335ms;">77</text>
+  <text class="bar-total" x="348.2" y="201.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1335ms;">15</text>
   <g class="bar-col" style="animation-delay: 420ms;">
     <g clip-path="url(#bar-clip-light-12)">
-      <rect x="366.65" y="224.80" width="16" height="3.20" fill="#446688"/>
-      <rect x="366.65" y="220.45" width="16" height="4.65" fill="#6D9C94"/>
-      <rect x="366.65" y="206.25" width="16" height="14.50" fill="#CFD6DE"/>
+      <rect x="366.65" y="200.15" width="16" height="27.85" fill="#446688"/>
+      <rect x="366.65" y="156.65" width="16" height="43.80" fill="#6D9C94"/>
+      <rect x="366.65" y="111.70" width="16" height="45.25" fill="#B78478"/>
+      <rect x="366.65" y="93.15" width="16" height="18.85" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="374.6" y="201.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1370ms;">15</text>
+  <text class="bar-total" x="374.6" y="88.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1370ms;">93</text>
   <g class="bar-col" style="animation-delay: 455ms;">
     <g clip-path="url(#bar-clip-light-13)">
-      <rect x="393.10" y="200.15" width="16" height="27.85" fill="#446688"/>
-      <rect x="393.10" y="156.65" width="16" height="43.80" fill="#6D9C94"/>
-      <rect x="393.10" y="111.70" width="16" height="45.25" fill="#B78478"/>
-      <rect x="393.10" y="93.15" width="16" height="18.85" fill="#CFD6DE"/>
+      <rect x="393.10" y="213.20" width="16" height="14.80" fill="#446688"/>
+      <rect x="393.10" y="210.30" width="16" height="3.20" fill="#6D9C94"/>
+      <rect x="393.10" y="194.35" width="16" height="16.25" fill="#8C7FA4"/>
+      <rect x="393.10" y="184.50" width="16" height="10.15" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="401.1" y="88.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1405ms;">93</text>
+  <text class="bar-total" x="401.1" y="179.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1405ms;">30</text>
   <g class="bar-col" style="animation-delay: 490ms;">
     <g clip-path="url(#bar-clip-light-14)">
-      <rect x="419.55" y="213.20" width="16" height="14.80" fill="#446688"/>
-      <rect x="419.55" y="210.30" width="16" height="3.20" fill="#6D9C94"/>
-      <rect x="419.55" y="194.35" width="16" height="16.25" fill="#8C7FA4"/>
-      <rect x="419.55" y="184.50" width="16" height="10.15" fill="#CFD6DE"/>
+      <rect x="419.55" y="220.45" width="16" height="7.55" fill="#446688"/>
+      <rect x="419.55" y="214.65" width="16" height="6.10" fill="#6D9C94"/>
+      <rect x="419.55" y="207.40" width="16" height="7.55" fill="#B78478"/>
+      <rect x="419.55" y="206.25" width="16" height="1.45" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="427.5" y="179.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1440ms;">30</text>
+  <text class="bar-total" x="427.5" y="201.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1440ms;">15</text>
   <g class="bar-col" style="animation-delay: 525ms;">
     <g clip-path="url(#bar-clip-light-15)">
-      <rect x="446.00" y="220.45" width="16" height="7.55" fill="#446688"/>
-      <rect x="446.00" y="214.65" width="16" height="6.10" fill="#6D9C94"/>
-      <rect x="446.00" y="207.40" width="16" height="7.55" fill="#B78478"/>
-      <rect x="446.00" y="206.25" width="16" height="1.45" fill="#CFD6DE"/>
+      <rect x="446.00" y="221.90" width="16" height="6.10" fill="#446688"/>
+      <rect x="446.00" y="219.00" width="16" height="3.20" fill="#6D9C94"/>
+      <rect x="446.00" y="217.55" width="16" height="1.75" fill="#B78478"/>
+      <rect x="446.00" y="210.60" width="16" height="7.25" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="454.0" y="201.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1475ms;">15</text>
+  <text class="bar-total" x="454.0" y="205.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1475ms;">12</text>
   <g class="bar-col" style="animation-delay: 560ms;">
     <g clip-path="url(#bar-clip-light-16)">
-      <rect x="472.45" y="221.90" width="16" height="6.10" fill="#446688"/>
-      <rect x="472.45" y="219.00" width="16" height="3.20" fill="#6D9C94"/>
-      <rect x="472.45" y="217.55" width="16" height="1.75" fill="#B78478"/>
-      <rect x="472.45" y="210.60" width="16" height="7.25" fill="#CFD6DE"/>
+      <rect x="472.45" y="217.55" width="16" height="10.45" fill="#446688"/>
+      <rect x="472.45" y="195.80" width="16" height="22.05" fill="#6D9C94"/>
+      <rect x="472.45" y="176.95" width="16" height="19.15" fill="#B78478"/>
+      <rect x="472.45" y="172.90" width="16" height="4.35" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="480.5" y="205.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1510ms;">12</text>
+  <text class="bar-total" x="480.5" y="167.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1510ms;">38</text>
   <g class="bar-col" style="animation-delay: 595ms;">
     <g clip-path="url(#bar-clip-light-17)">
-      <rect x="498.90" y="217.55" width="16" height="10.45" fill="#446688"/>
-      <rect x="498.90" y="195.80" width="16" height="22.05" fill="#6D9C94"/>
-      <rect x="498.90" y="176.95" width="16" height="19.15" fill="#B78478"/>
-      <rect x="498.90" y="172.90" width="16" height="4.35" fill="#CFD6DE"/>
+      <rect x="498.90" y="213.20" width="16" height="14.80" fill="#446688"/>
+      <rect x="498.90" y="204.50" width="16" height="9.00" fill="#6D9C94"/>
+      <rect x="498.90" y="195.80" width="16" height="9.00" fill="#B78478"/>
+      <rect x="498.90" y="184.50" width="16" height="11.60" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="506.9" y="167.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1545ms;">38</text>
+  <text class="bar-total" x="506.9" y="179.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1545ms;">30</text>
   <g class="bar-col" style="animation-delay: 630ms;">
     <g clip-path="url(#bar-clip-light-18)">
-      <rect x="525.35" y="213.20" width="16" height="14.80" fill="#446688"/>
-      <rect x="525.35" y="204.50" width="16" height="9.00" fill="#6D9C94"/>
-      <rect x="525.35" y="195.80" width="16" height="9.00" fill="#B78478"/>
-      <rect x="525.35" y="184.50" width="16" height="11.60" fill="#CFD6DE"/>
+      <rect x="525.35" y="200.15" width="16" height="27.85" fill="#446688"/>
+      <rect x="525.35" y="179.85" width="16" height="20.60" fill="#6D9C94"/>
+      <rect x="525.35" y="162.45" width="16" height="17.70" fill="#B78478"/>
+      <rect x="525.35" y="155.50" width="16" height="7.25" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="533.4" y="179.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1580ms;">30</text>
+  <text class="bar-total" x="533.4" y="150.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1580ms;">50</text>
   <g class="bar-col" style="animation-delay: 665ms;">
     <g clip-path="url(#bar-clip-light-19)">
-      <rect x="551.81" y="200.15" width="16" height="27.85" fill="#446688"/>
-      <rect x="551.81" y="179.85" width="16" height="20.60" fill="#6D9C94"/>
-      <rect x="551.81" y="162.45" width="16" height="17.70" fill="#B78478"/>
-      <rect x="551.81" y="155.50" width="16" height="7.25" fill="#CFD6DE"/>
+      <rect x="551.81" y="221.90" width="16" height="6.10" fill="#446688"/>
+      <rect x="551.81" y="217.55" width="16" height="4.65" fill="#6D9C94"/>
+      <rect x="551.81" y="213.50" width="16" height="4.35" fill="#B78478"/>
     </g>
   </g>
-  <text class="bar-total" x="559.8" y="150.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1615ms;">50</text>
+  <text class="bar-total" x="559.8" y="208.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1615ms;">10</text>
   <g class="bar-col" style="animation-delay: 700ms;">
     <g clip-path="url(#bar-clip-light-20)">
-      <rect x="578.26" y="221.90" width="16" height="6.10" fill="#446688"/>
-      <rect x="578.26" y="217.55" width="16" height="4.65" fill="#6D9C94"/>
-      <rect x="578.26" y="213.50" width="16" height="4.35" fill="#B78478"/>
+      <rect x="578.26" y="201.60" width="16" height="26.40" fill="#446688"/>
+      <rect x="578.26" y="192.90" width="16" height="9.00" fill="#6D9C94"/>
+      <rect x="578.26" y="185.65" width="16" height="7.55" fill="#B78478"/>
+      <rect x="578.26" y="180.15" width="16" height="5.80" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="586.3" y="208.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1650ms;">10</text>
+  <text class="bar-total" x="586.3" y="175.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1650ms;">33</text>
   <g class="bar-col" style="animation-delay: 735ms;">
     <g clip-path="url(#bar-clip-light-21)">
-      <rect x="604.71" y="201.60" width="16" height="26.40" fill="#446688"/>
-      <rect x="604.71" y="192.90" width="16" height="9.00" fill="#6D9C94"/>
-      <rect x="604.71" y="185.65" width="16" height="7.55" fill="#B78478"/>
-      <rect x="604.71" y="180.15" width="16" height="5.80" fill="#CFD6DE"/>
+      <rect x="604.71" y="182.75" width="16" height="45.25" fill="#446688"/>
+      <rect x="604.71" y="149.40" width="16" height="33.65" fill="#6D9C94"/>
+      <rect x="604.71" y="142.15" width="16" height="7.55" fill="#B78478"/>
+      <rect x="604.71" y="120.70" width="16" height="21.75" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="612.7" y="175.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1685ms;">33</text>
+  <text class="bar-total" x="612.7" y="115.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1685ms;">74</text>
   <g class="bar-col" style="animation-delay: 770ms;">
     <g clip-path="url(#bar-clip-light-22)">
-      <rect x="631.16" y="182.75" width="16" height="45.25" fill="#446688"/>
-      <rect x="631.16" y="149.40" width="16" height="33.65" fill="#6D9C94"/>
-      <rect x="631.16" y="142.15" width="16" height="7.55" fill="#B78478"/>
-      <rect x="631.16" y="120.70" width="16" height="21.75" fill="#CFD6DE"/>
+      <rect x="631.16" y="201.60" width="16" height="26.40" fill="#446688"/>
+      <rect x="631.16" y="174.05" width="16" height="27.85" fill="#6D9C94"/>
+      <rect x="631.16" y="165.35" width="16" height="9.00" fill="#B78478"/>
+      <rect x="631.16" y="149.70" width="16" height="15.95" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="639.2" y="115.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1720ms;">74</text>
+  <text class="bar-total" x="639.2" y="144.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1720ms;">54</text>
   <g class="bar-col" style="animation-delay: 805ms;">
     <g clip-path="url(#bar-clip-light-23)">
-      <rect x="657.61" y="201.60" width="16" height="26.40" fill="#446688"/>
-      <rect x="657.61" y="174.05" width="16" height="27.85" fill="#6D9C94"/>
-      <rect x="657.61" y="165.35" width="16" height="9.00" fill="#B78478"/>
-      <rect x="657.61" y="149.70" width="16" height="15.95" fill="#CFD6DE"/>
+      <rect x="657.61" y="203.05" width="16" height="24.95" fill="#446688"/>
+      <rect x="657.61" y="190.00" width="16" height="13.35" fill="#6D9C94"/>
+      <rect x="657.61" y="179.85" width="16" height="10.45" fill="#B78478"/>
+      <rect x="657.61" y="178.70" width="16" height="1.45" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="665.6" y="144.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1755ms;">54</text>
+  <text class="bar-total" x="665.6" y="173.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1755ms;">34</text>
   <g class="bar-col" style="animation-delay: 840ms;">
     <g clip-path="url(#bar-clip-light-24)">
-      <rect x="684.06" y="203.05" width="16" height="24.95" fill="#446688"/>
-      <rect x="684.06" y="190.00" width="16" height="13.35" fill="#6D9C94"/>
-      <rect x="684.06" y="179.85" width="16" height="10.45" fill="#B78478"/>
-      <rect x="684.06" y="178.70" width="16" height="1.45" fill="#CFD6DE"/>
+      <rect x="684.06" y="169.70" width="16" height="58.30" fill="#446688"/>
+      <rect x="684.06" y="161.00" width="16" height="9.00" fill="#6D9C94"/>
+      <rect x="684.06" y="153.75" width="16" height="7.55" fill="#B78478"/>
+      <rect x="684.06" y="146.80" width="16" height="7.25" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="692.1" y="173.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1790ms;">34</text>
+  <text class="bar-total" x="692.1" y="141.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1790ms;">56</text>
   <g class="bar-col" style="animation-delay: 875ms;">
     <g clip-path="url(#bar-clip-light-25)">
-      <rect x="710.52" y="169.70" width="16" height="58.30" fill="#446688"/>
-      <rect x="710.52" y="161.00" width="16" height="9.00" fill="#6D9C94"/>
-      <rect x="710.52" y="153.75" width="16" height="7.55" fill="#B78478"/>
-      <rect x="710.52" y="146.80" width="16" height="7.25" fill="#CFD6DE"/>
+      <rect x="710.52" y="225.00" width="16" height="3.00" fill="#446688"/>
     </g>
   </g>
-  <text class="bar-total" x="718.5" y="141.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1825ms;">56</text>
+  <text class="bar-total" x="718.5" y="220.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1825ms;">2</text>
   <g class="bar-col" style="animation-delay: 910ms;">
     <g clip-path="url(#bar-clip-light-26)">
-      <rect x="736.97" y="225.00" width="16" height="3.00" fill="#446688"/>
+      <rect x="736.97" y="108.80" width="16" height="119.20" fill="#446688"/>
+      <rect x="736.97" y="79.80" width="16" height="29.30" fill="#6D9C94"/>
+      <rect x="736.97" y="72.55" width="16" height="7.55" fill="#B78478"/>
+      <rect x="736.97" y="71.40" width="16" height="1.45" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="745.0" y="220.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1860ms;">2</text>
+  <text class="bar-total" x="745.0" y="66.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1860ms;">108</text>
   <g class="bar-col" style="animation-delay: 945ms;">
     <g clip-path="url(#bar-clip-light-27)">
-      <rect x="763.42" y="108.80" width="16" height="119.20" fill="#446688"/>
-      <rect x="763.42" y="79.80" width="16" height="29.30" fill="#6D9C94"/>
-      <rect x="763.42" y="72.55" width="16" height="7.55" fill="#B78478"/>
-      <rect x="763.42" y="71.40" width="16" height="1.45" fill="#CFD6DE"/>
+      <rect x="763.42" y="207.70" width="16" height="20.30" fill="#446688"/>
     </g>
   </g>
-  <text class="bar-total" x="771.4" y="66.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1895ms;">108</text>
+  <text class="bar-total" x="771.4" y="202.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1895ms;">14</text>
   <g class="bar-col" style="animation-delay: 980ms;">
     <g clip-path="url(#bar-clip-light-28)">
-      <rect x="789.87" y="207.70" width="16" height="20.30" fill="#446688"/>
+      <rect x="789.87" y="216.10" width="16" height="11.90" fill="#446688"/>
+      <rect x="789.87" y="204.50" width="16" height="11.90" fill="#6D9C94"/>
+      <rect x="789.87" y="195.80" width="16" height="9.00" fill="#B78478"/>
+      <rect x="789.87" y="194.35" width="16" height="1.75" fill="#8C7FA4"/>
+      <rect x="789.87" y="172.90" width="16" height="21.75" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="797.9" y="202.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1930ms;">14</text>
+  <text class="bar-total" x="797.9" y="167.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1930ms;">38</text>
   <g class="bar-col" style="animation-delay: 1015ms;">
     <g clip-path="url(#bar-clip-light-29)">
-      <rect x="816.32" y="216.10" width="16" height="11.90" fill="#446688"/>
-      <rect x="816.32" y="204.50" width="16" height="11.90" fill="#6D9C94"/>
-      <rect x="816.32" y="195.80" width="16" height="9.00" fill="#B78478"/>
-      <rect x="816.32" y="194.35" width="16" height="1.75" fill="#8C7FA4"/>
-      <rect x="816.32" y="172.90" width="16" height="21.75" fill="#CFD6DE"/>
+      <rect x="816.32" y="185.65" width="16" height="42.35" fill="#446688"/>
+      <rect x="816.32" y="181.30" width="16" height="4.65" fill="#6D9C94"/>
+      <rect x="816.32" y="176.95" width="16" height="4.65" fill="#B78478"/>
+      <rect x="816.32" y="175.50" width="16" height="1.75" fill="#8C7FA4"/>
+      <rect x="816.32" y="168.55" width="16" height="7.25" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="824.3" y="167.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1965ms;">38</text>
+  <text class="bar-total" x="824.3" y="163.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 1965ms;">41</text>
   <g class="bar-col" style="animation-delay: 1050ms;">
     <g clip-path="url(#bar-clip-light-30)">
-      <rect x="842.77" y="190.00" width="16" height="38.00" fill="#446688"/>
-      <rect x="842.77" y="185.65" width="16" height="4.65" fill="#6D9C94"/>
-      <rect x="842.77" y="181.30" width="16" height="4.65" fill="#B78478"/>
-      <rect x="842.77" y="179.85" width="16" height="1.75" fill="#8C7FA4"/>
-      <rect x="842.77" y="172.90" width="16" height="7.25" fill="#CFD6DE"/>
+      <rect x="842.77" y="226.25" width="16" height="1.75" fill="#446688"/>
+      <rect x="842.77" y="220.75" width="16" height="5.80" fill="#CFD6DE"/>
     </g>
   </g>
-  <text class="bar-total" x="850.8" y="167.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 2000ms;">38</text>
-  <text x="57.2" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">29</text>
-  <text x="57.2" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#57606A">Nov</text>
-  <text x="83.7" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">30</text>
-  <text x="110.1" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">1</text>
-  <text x="110.1" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#57606A">Dec</text>
-  <text x="136.6" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">2</text>
-  <text x="163.0" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">3</text>
-  <text x="189.5" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">4</text>
-  <text x="215.9" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">5</text>
-  <text x="242.4" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">6</text>
-  <text x="268.8" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">7</text>
-  <text x="295.3" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">8</text>
-  <text x="321.7" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">9</text>
-  <text x="348.2" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">10</text>
-  <text x="374.6" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">11</text>
-  <text x="401.1" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">12</text>
-  <text x="427.5" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">13</text>
-  <text x="454.0" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">14</text>
-  <text x="480.5" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">15</text>
-  <text x="506.9" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">16</text>
-  <text x="533.4" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">17</text>
-  <text x="559.8" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">18</text>
-  <text x="586.3" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">19</text>
-  <text x="612.7" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">20</text>
-  <text x="639.2" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">21</text>
-  <text x="665.6" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">22</text>
-  <text x="692.1" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">23</text>
-  <text x="718.5" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">24</text>
-  <text x="745.0" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">25</text>
-  <text x="771.4" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">26</text>
-  <text x="797.9" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">27</text>
-  <text x="824.3" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">28</text>
-  <text x="850.8" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">29</text>
+  <text class="bar-total" x="850.8" y="215.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#57606A" style="animation-delay: 2000ms;">5</text>
+  <text x="57.2" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">30</text>
+  <text x="83.7" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">1</text>
+  <text x="83.7" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#57606A">Dec</text>
+  <text x="110.1" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">2</text>
+  <text x="136.6" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">3</text>
+  <text x="163.0" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">4</text>
+  <text x="189.5" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">5</text>
+  <text x="215.9" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">6</text>
+  <text x="242.4" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">7</text>
+  <text x="268.8" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">8</text>
+  <text x="295.3" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">9</text>
+  <text x="321.7" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">10</text>
+  <text x="348.2" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">11</text>
+  <text x="374.6" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">12</text>
+  <text x="401.1" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">13</text>
+  <text x="427.5" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">14</text>
+  <text x="454.0" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">15</text>
+  <text x="480.5" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">16</text>
+  <text x="506.9" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">17</text>
+  <text x="533.4" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">18</text>
+  <text x="559.8" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">19</text>
+  <text x="586.3" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">20</text>
+  <text x="612.7" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">21</text>
+  <text x="639.2" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">22</text>
+  <text x="665.6" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">23</text>
+  <text x="692.1" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">24</text>
+  <text x="718.5" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">25</text>
+  <text x="745.0" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">26</text>
+  <text x="771.4" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">27</text>
+  <text x="797.9" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">28</text>
+  <text x="824.3" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">29</text>
+  <text x="850.8" y="246" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606A">30</text>
 </svg>
